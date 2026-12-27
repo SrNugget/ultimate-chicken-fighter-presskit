@@ -650,3 +650,8 @@ a:hover {
     max-width: 36%;
   }
 }
+
+.languages {
+  margin: 5px 0 15px;
+  padding: 0 15px;
+}
